@@ -1,0 +1,37 @@
+{
+  "game": "sky-dunes",
+  "title": "Sky Dunes",
+  "built": "2026-12-06T19:01:34.600Z",
+  "files": {
+    "data": {
+      "type": "application/octet-stream",
+      "size": 28563702,
+      "parts": [
+        {
+          "name": "data-5213a664509513db.bin",
+          "size": 18350398
+        }
+      ]
+    },
+    "framework": {
+      "type": "text/javascript",
+      "size": 437024,
+      "parts": [
+        {
+          "name": "framework-54eb96d478cd18f6.bin",
+          "size": 91483
+        }
+      ]
+    },
+    "wasm": {
+      "type": "application/wasm",
+      "size": 58186789,
+      "parts": [
+        {
+          "name": "wasm-7872bf25f1e19ff7.bin",
+          "size": 15002504
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "game": "powder-dash",
+  "title": "Powder Dash",
+  "built": "2026-12-06T13:44:00.211Z",
+  "files": {
+    "data": {
+      "type": "application/octet-stream",
+      "size": 135443121,
+      "parts": [
+        {
+          "name": "data-584f1d808288a9b9.bin",
+          "size": 41943068
+        },
+        {
+          "name": "data-42844ea1f0b212d5.bin",
+          "size": 41943068
+        },
+        {
+          "name": "data-7637b7d4848c103c.bin",
+          "size": 29828514
+        }
+      ]
+    },
+    "framework": {
+      "type": "text/javascript",
+      "size": 348024,
+      "parts": [
+        {
+          "name": "framework-cd472c9426374bd7.bin",
+          "size": 80401
+        }
+      ]
+    },
+    "wasm": {
+      "type": "application/wasm",
+      "size": 64456596,
+      "parts": [
+        {
+          "name": "wasm-65b553f9f1150f5b.bin",
+          "size": 15980904
+        }
+      ]
+    }
+  }
+}

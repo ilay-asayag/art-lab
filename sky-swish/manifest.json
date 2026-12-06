@@ -1,0 +1,37 @@
+{
+  "game": "sky-swish",
+  "title": "Sky Swish",
+  "built": "2026-12-06T17:23:19.969Z",
+  "files": {
+    "data": {
+      "type": "application/octet-stream",
+      "size": 25764057,
+      "parts": [
+        {
+          "name": "data-8f8afebe1a834766.bin",
+          "size": 15875191
+        }
+      ]
+    },
+    "framework": {
+      "type": "text/javascript",
+      "size": 438429,
+      "parts": [
+        {
+          "name": "framework-95c2341a359d25ec.bin",
+          "size": 91495
+        }
+      ]
+    },
+    "wasm": {
+      "type": "application/wasm",
+      "size": 58309485,
+      "parts": [
+        {
+          "name": "wasm-e79c1c8a3d6e7bb6.bin",
+          "size": 15058428
+        }
+      ]
+    }
+  }
+}

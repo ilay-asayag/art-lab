@@ -1,0 +1,37 @@
+{
+  "game": "pixel-picnic",
+  "title": "Pixel Picnic",
+  "built": "2026-12-06T16:49:05.010Z",
+  "files": {
+    "data": {
+      "type": "application/octet-stream",
+      "size": 12235748,
+      "parts": [
+        {
+          "name": "data-8942fea51086004e.bin",
+          "size": 4649921
+        }
+      ]
+    },
+    "framework": {
+      "type": "text/javascript",
+      "size": 347730,
+      "parts": [
+        {
+          "name": "framework-77644828c1a4537a.bin",
+          "size": 80497
+        }
+      ]
+    },
+    "wasm": {
+      "type": "application/wasm",
+      "size": 49975228,
+      "parts": [
+        {
+          "name": "wasm-c9e584830680948f.bin",
+          "size": 12728875
+        }
+      ]
+    }
+  }
+}

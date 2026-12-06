@@ -1,0 +1,37 @@
+{
+  "game": "throne-rock",
+  "title": "Throne Rock",
+  "built": "2026-12-06T13:43:55.526Z",
+  "files": {
+    "data": {
+      "type": "application/octet-stream",
+      "size": 17382308,
+      "parts": [
+        {
+          "name": "data-7f18678dfc689ea0.bin",
+          "size": 7819312
+        }
+      ]
+    },
+    "framework": {
+      "type": "text/javascript",
+      "size": 341776,
+      "parts": [
+        {
+          "name": "framework-c23b528b101a6f0b.bin",
+          "size": 79000
+        }
+      ]
+    },
+    "wasm": {
+      "type": "application/wasm",
+      "size": 61365715,
+      "parts": [
+        {
+          "name": "wasm-6ad5e3e24f7b0fe7.bin",
+          "size": 15360446
+        }
+      ]
+    }
+  }
+}

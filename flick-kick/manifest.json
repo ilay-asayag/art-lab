@@ -1,0 +1,37 @@
+{
+  "game": "flick-kick",
+  "title": "Flick Kick",
+  "built": "2026-12-06T20:56:34.692Z",
+  "files": {
+    "data": {
+      "type": "application/octet-stream",
+      "size": 20404468,
+      "parts": [
+        {
+          "name": "data-7bc74e0c0fa3fe67.bin",
+          "size": 12050491
+        }
+      ]
+    },
+    "framework": {
+      "type": "text/javascript",
+      "size": 337933,
+      "parts": [
+        {
+          "name": "framework-4de5d79e9213696a.bin",
+          "size": 78314
+        }
+      ]
+    },
+    "wasm": {
+      "type": "application/wasm",
+      "size": 39986164,
+      "parts": [
+        {
+          "name": "wasm-441b5255622e7a90.bin",
+          "size": 10691870
+        }
+      ]
+    }
+  }
+}
